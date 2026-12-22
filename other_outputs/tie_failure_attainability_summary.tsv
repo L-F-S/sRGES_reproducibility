@@ -1,0 +1,4 @@
+cancer	n_states	n_ours_failing	n_published_value_not_forced	frac_published_value_not_forced	n_our_value_drawn_at_least_once	frac_our_value_drawn_at_least_once	n_always_published	n_hard_core_never_ours	median_n_distinct_values	max_n_distinct_values	median_frac_states_equal_published	min_frac_states_equal_published
+LIHC	200	2398	2398	1.0	2398	1.0	0	0	2.0	8	0.5	0.085
+BRCA	200	2469	2469	1.0	2469	1.0	0	0	2.0	14	0.5	0.04
+COAD	200	2390	2390	1.0	2390	1.0	0	0	2.0	20	0.5	0.015

@@ -1,0 +1,6 @@
+Warning message:
+In readLines(file.path(src, "core_functions.R")) :
+  incomplete final line found on '/home/signorini/binchen_review/sources/chen2017_code/RGES_paper_code_2017/core_functions.R'
+LIHC  n=5000 | run A vs published: exact=4819 (96.38%) max|d|=2.824e-01 | run B vs published: exact=4821 (96.42%) max|d|=2.045e-03 | run A vs run B: exact=4812 (96.24%) max|d|=2.824e-01
+BRCA  n=5000 | run A vs published: exact=4801 (96.02%) max|d|=3.067e-03 | run B vs published: exact=4821 (96.42%) max|d|=2.045e-03 | run A vs run B: exact=4817 (96.34%) max|d|=2.045e-03
+COAD  n=5000 | run A vs published: exact=4817 (96.34%) max|d|=3.436e-01 | run B vs published: exact=4818 (96.36%) max|d|=2.045e-03 | run A vs run B: exact=4811 (96.22%) max|d|=3.436e-01

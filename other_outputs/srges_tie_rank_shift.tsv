@@ -1,0 +1,4 @@
+cancer	n_drugs	mean_instances_per_drug	median_rank_shift	mean_rank_shift	max_rank_shift	n_drugs_rank_shift_gt_1	n_drugs_rank_shift_gt_10	n_drugs_rank_shift_gt_100	n_drugs_abs_diff_gt_0.001	n_drugs_abs_diff_gt_0.01	n_drugs_abs_diff_gt_0.05	top10_overlap	top10_identical_order	top50_overlap	top50_identical_order	top100_overlap	top100_identical_order	top500_overlap	top500_identical_order
+LIHC	12024	4.399201596806387	1.0	1.5015801729873586	1581.0	2482	151	7	18	6	2	1.0	True	1.0	True	0.99	False	1.0	False
+BRCA	12024	4.399201596806387	1.0	1.2511643379906854	1698.0	1878	170	3	6	2	1	1.0	False	1.0	False	1.0	False	0.998	False
+COAD	12024	4.399201596806387	1.0	2.076763140385895	2868.0	2496	198	14	42	7	2	1.0	True	0.98	False	1.0	False	1.0	False

@@ -1,0 +1,15 @@
+Warning message:
+In readLines(file.path(src, "core_functions.R")) :
+  incomplete final line found on '/home/signorini/binchen_review/sources/chen2017_code/RGES_paper_code_2017/core_functions.R'
+LIHC seed 101: 66510 signatures, 3.0 min
+LIHC seed 202: 66510 signatures, 2.9 min
+LIHC seed 303: 66510 signatures, 2.9 min
+written: /home/signorini/binchen_review/other_outputs/rges_chen_rerun_ids_LIHC.tsv
+BRCA seed 101: 66510 signatures, 2.9 min
+BRCA seed 202: 66510 signatures, 2.9 min
+BRCA seed 303: 66510 signatures, 2.9 min
+written: /home/signorini/binchen_review/other_outputs/rges_chen_rerun_ids_BRCA.tsv
+COAD seed 101: 66510 signatures, 2.8 min
+COAD seed 202: 66510 signatures, 2.8 min
+COAD seed 303: 66510 signatures, 2.9 min
+written: /home/signorini/binchen_review/other_outputs/rges_chen_rerun_ids_COAD.tsv

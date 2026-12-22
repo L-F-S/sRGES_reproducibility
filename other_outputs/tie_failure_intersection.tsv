@@ -1,0 +1,4 @@
+cancer	n_signatures	n_states	n_ours_fail	n_theirs_fail_union	n_theirs_fail_all_states	n_intersection_union	n_ours_outside_theirs_union	frac_ours_inside_theirs_union	n_theirs_union_outside_ours	n_intersection_all_states	n_stable_across_states_and_differing	n_ours_fail_not_tie_exposed	n_ours_fail_with_state_variation	n_ours_fail_matched_by_some_state	frac_ours_fail_matched_by_some_state	n_fail_state_101	n_fail_state_202	n_fail_state_303
+LIHC	66510	3	2398	4246	627	2121	277	0.8844870725604671	2125	303	569	0	1853	2083	0.8686405337781484	2444	2444	2443
+BRCA	66510	3	2469	4297	672	2156	313	0.8732280275415147	2141	369	604	0	1836	2110	0.8545970028351559	2462	2501	2489
+COAD	66510	3	2390	4162	620	2092	298	0.8753138075313808	2070	303	586	0	1816	2049	0.8573221757322176	2388	2374	2399

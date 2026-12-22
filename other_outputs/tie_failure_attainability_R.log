@@ -1,0 +1,15 @@
+Warning message:
+In readLines(file.path(src, "core_functions.R")) :
+  incomplete final line found on '/home/signorini/binchen_review/sources/chen2017_code/RGES_paper_code_2017/core_functions.R'
+LIHC: 2398 signatures x 100 states, 10.2 min
+  published value forced (all 100 states): 0 of 2398
+  our value drawn at least once: 2398 of 2398
+written: /home/signorini/binchen_review/other_outputs/tie_failure_attainability_R_LIHC.tsv
+BRCA: 2469 signatures x 100 states, 10.7 min
+  published value forced (all 100 states): 0 of 2469
+  our value drawn at least once: 2469 of 2469
+written: /home/signorini/binchen_review/other_outputs/tie_failure_attainability_R_BRCA.tsv
+COAD: 2390 signatures x 100 states, 10.0 min
+  published value forced (all 100 states): 0 of 2390
+  our value drawn at least once: 2390 of 2390
+written: /home/signorini/binchen_review/other_outputs/tie_failure_attainability_R_COAD.tsv

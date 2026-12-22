@@ -1,0 +1,2 @@
+n_genes	n_signatures	stored_decimals	clip_abs_value	n_columns_with_ties	frac_columns_with_ties	mean_tied_values_per_column	median_tied_values_per_column	min_tied_values_per_column	max_tied_values_per_column	mean_tie_groups_per_column	max_group_size	total_tied_values	total_tied_at_clip	frac_tied_at_clip	frac_values_tied
+978	66511	4	10.0	66505	0.9999097893581513	30.2056652283081	30.0	0	122	14.876050578099862	63	2009009	17889	0.008904390174459148	0.03088513827025368

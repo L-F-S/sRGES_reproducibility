@@ -1,0 +1,32 @@
+[load] /home/signorini/data/BinChen2017/data/data/raw/lincs/lincs_signatures_cmpd_landmark.RData
+       978 genes x 66511 signatures
+  LIHC: instances 66510, drugs 12024, instance A-vs-B max 0.3044, drug A-vs-B max 0.1034
+  BRCA: instances 66510, drugs 12024, instance A-vs-B max 0.2617, drug A-vs-B max 0.0899
+  COAD: instances 66510, drugs 12024, instance A-vs-B max 0.3436, drug A-vs-B max 0.0721
+cancer    level                         comparison     n  n_exact  frac_exact  mean_abs_diff  median_abs_diff  max_abs_diff  pearson_r  spearman_rho  top10_overlap  top100_overlap
+  LIHC instance         deterministic vs published 66510    64087    0.963569   6.018143e-05     2.220446e-16  3.441503e-01   0.999979      0.999980            NaN             NaN
+  LIHC instance               state A vs published 66510    64129    0.964201   5.821595e-05     2.220446e-16  3.441503e-01   0.999979      0.999981            NaN             NaN
+  LIHC instance               state B vs published 66510    64118    0.964035   6.490399e-05     2.220446e-16  3.441503e-01   0.999974      0.999976            NaN             NaN
+  LIHC instance                 state A vs state B 66510    64066    0.963254   6.805529e-05     0.000000e+00  3.044344e-01   0.999974      0.999978            NaN             NaN
+  LIHC     drug published instances vs bundle file 12024    12024    1.000000   1.794493e-16     1.110223e-16  5.551115e-16   1.000000      1.000000            1.0            1.00
+  LIHC     drug             state A vs bundle file 12024      686    0.057053   3.450951e-05     1.103686e-06  3.567166e-02   0.999997      0.999997            1.0            1.00
+  LIHC     drug             state B vs bundle file 12024      683    0.056803   5.017612e-05     7.356857e-07  1.034186e-01   0.999976      0.999980            1.0            0.99
+  LIHC     drug                 state A vs state B 12024      684    0.056886   5.275290e-05     1.138007e-07  1.034170e-01   0.999976      0.999979            1.0            0.99
+  BRCA instance         deterministic vs published 66510    64025    0.962637   4.388975e-05     1.665335e-16  1.823597e-01   0.999994      0.999996            NaN             NaN
+  BRCA instance               state A vs published 66510    64038    0.962833   6.395210e-05     1.665335e-16  3.235529e-01   0.999961      0.999973            NaN             NaN
+  BRCA instance               state B vs published 66510    64028    0.962682   5.326608e-05     1.665335e-16  3.235529e-01   0.999976      0.999981            NaN             NaN
+  BRCA instance                 state A vs state B 66510    64030    0.962712   5.285567e-05     0.000000e+00  2.617142e-01   0.999980      0.999985            NaN             NaN
+  BRCA     drug published instances vs bundle file 12024    12024    1.000000   1.785293e-16     1.249001e-16  5.551115e-16   1.000000      1.000000            1.0            1.00
+  BRCA     drug             state A vs bundle file 12024      680    0.056554   4.773997e-05     3.065460e-06  8.985479e-02   0.999987      0.999986            1.0            1.00
+  BRCA     drug             state B vs bundle file 12024      683    0.056803   3.803494e-05     8.941338e-06  3.109798e-02   0.999998      0.999998            1.0            1.00
+  BRCA     drug                 state A vs state B 12024      678    0.056387   4.218804e-05     3.929265e-06  8.986887e-02   0.999988      0.999988            1.0            1.00
+  COAD instance         deterministic vs published 66510    64082    0.963494   1.133681e-04     1.110223e-16  3.435583e-01   0.999847      0.999869            NaN             NaN
+  COAD instance               state A vs published 66510    64075    0.963389   9.259963e-05     1.110223e-16  3.435583e-01   0.999888      0.999908            NaN             NaN
+  COAD instance               state B vs published 66510    64023    0.962607   9.618876e-05     1.110223e-16  2.891301e-01   0.999892      0.999903            NaN             NaN
+  COAD instance                 state A vs state B 66510    64065    0.963239   1.043261e-04     0.000000e+00  3.435583e-01   0.999864      0.999889            NaN             NaN
+  COAD     drug published instances vs bundle file 12024    12024    1.000000   1.446898e-16     5.551115e-17  6.106227e-16   1.000000      1.000000            1.0            1.00
+  COAD     drug             state A vs bundle file 12024      681    0.056637   4.788717e-05     1.443082e-05  7.224589e-02   0.999985      0.999969            1.0            1.00
+  COAD     drug             state B vs bundle file 12024      695    0.057801   5.915375e-05     1.462056e-05  5.480328e-02   0.999978      0.999974            1.0            1.00
+  COAD     drug                 state A vs state B 12024      689    0.057302   5.281930e-05     4.578367e-07  7.207630e-02   0.999970      0.999947            1.0            1.00
+
+written: /home/signorini/binchen_review/other_outputs/srges_tie_propagation_summary.tsv

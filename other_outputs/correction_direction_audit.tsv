@@ -1,0 +1,17 @@
+scope	quantity	value	note
+population	drugs scored	12024.0	
+population	drugs scoring more negative	10420.0	delta_sRGES < 0
+population	drugs scoring less negative	0.0	delta_sRGES > 0; zero by construction, both changed cells take a more negative estimate
+population	drugs with unchanged score	1604.0	no instance in either changed cell
+population	median delta_sRGES	-0.0399118494713885	
+population	drugs rising in rank	5893.0	
+population	drugs falling in rank	6102.0	
+population	drugs unchanged in rank	29.0	
+population	median abs delta_rank	191.0	over all scored drugs, both directions
+population	mean abs delta_rank	304.73552894211576	
+population	max abs delta_rank	2048.0	
+CGK-733	delta_sRGES	-0.0650638466281083	role: validated; steeper than the median shift; rank 23 -> 21
+strophanthidin	delta_sRGES	-0.0514457676142591	role: validated; steeper than the median shift; rank 75 -> 71
+FCCP	delta_sRGES	-0.0474545531173951	role: validated; steeper than the median shift; rank 167 -> 144
+pyrvinium-pamoate	delta_sRGES	-0.0680847870188762	role: validated; steeper than the median shift; rank 281 -> 160
+pyrvinium	delta_sRGES	-0.0304814076936387	role: separate LINCS entry; shallower than the median shift; rank 285 -> 353

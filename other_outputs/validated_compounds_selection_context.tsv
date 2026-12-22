@@ -1,0 +1,11 @@
+pert_iname	role	arm	rank	n_drugs_ranked_above	n_above_unnamed_brd_code	n_above_named_compound	n_drugs_scored	n_unnamed_brd_codes_scored
+strophanthidin	validated	binchen_r	75	74	60	14	12024	8634
+strophanthidin	validated	corrected	71	70	51	19	12024	8634
+FCCP	validated	binchen_r	167	166	124	42	12024	8634
+FCCP	validated	corrected	144	143	100	43	12024	8634
+CGK-733	validated	binchen_r	23	22	18	4	12024	8634
+CGK-733	validated	corrected	21	20	16	4	12024	8634
+pyrvinium-pamoate	validated	binchen_r	281	280	212	68	12024	8634
+pyrvinium-pamoate	validated	corrected	160	159	110	49	12024	8634
+pyrvinium	same compound, separate LINCS entry	binchen_r	285	284	214	70	12024	8634
+pyrvinium	same compound, separate LINCS entry	corrected	353	352	257	95	12024	8634

@@ -1,0 +1,21 @@
+# Third-party material. Retrievable from the commits, DOIs and accessions cited
+# in the paper; not redistributed here.
+sources/
+
+# Working material of the review, not part of the deposit.
+paper/sections/
+paper/plan.md
+curator_digest.md
+evidence_inventory.md
+binchen_octad_problems.md
+
+# Scratch
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Build artifact of the LaTeX bundle
+paper/*.zip
+
+# The manuscript is not part of the public deposit
+paper/

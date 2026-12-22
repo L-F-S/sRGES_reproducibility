@@ -1,0 +1,18 @@
+alternative	n_drugs_compared	n_mismatch	mismatch_rate
+median, all rows (recipe B/D, reference)	283	26	0.09187279151943463
+median, grouped on pref_name	283	26	0.09187279151943463
+median, grouped on standard_inchi	283	26	0.09187279151943463
+median, grouped on pubchem_cid	283	26	0.09187279151943463
+median, IC50 rows only, no cell-line filter	275	29	0.10545454545454545
+median, dedup on pert_iname + standard_value	283	46	0.1625441696113074
+median, grouped on pert_id	283	59	0.20848056537102475
+median, no dedup, higher central value	283	75	0.26501766784452296
+median, no dedup, lower central value	283	77	0.27208480565371024
+median, dedup on pert_iname + doc_id	283	93	0.3286219081272085
+mean, no dedup	283	126	0.4452296819787986
+mean, deduplicated	283	126	0.4452296819787986
+minimum	283	149	0.5265017667844523
+maximum	283	152	0.5371024734982333
+geometric mean, deduplicated	283	154	0.5441696113074205
+median over the three sheets pooled	283	169	0.5971731448763251
+median, non-IC50 rows only	25	18	0.72
